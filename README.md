@@ -1,27 +1,49 @@
-# ProyectoPwa
+# proyecto_pwa
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 14.2.9.
+Proyecto Angular 14 (marzo-abril de 2023) para probar cómo se convierte una aplicación Angular en una PWA. Es muy básico: el contenido de la página sigue siendo el de la plantilla de Angular CLI.
 
-## Development server
+## Qué hay
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+- Módulo `ServiceWorkerModule` registrado (`ngsw-worker.js`) y configuración en `ngsw-config.json`.
+- `src/manifest.webmanifest` con los iconos de 72 a 512 px.
+- `ng build` compila sin errores. No he comprobado desde aquí que se pueda instalar como aplicación ni que el service worker funcione.
 
-## Code scaffolding
+## Cómo probarlo
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+El service worker solo se activa en la compilación de producción, y hay que servirla con un servidor estático, por ejemplo:
 
-## Build
+```
+npm ci
+npx ng build
+npx http-server -p 8080 dist/proyecto_pwa
+```
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+## Licencia
 
-## Running unit tests
+MIT, ver [LICENSE](LICENSE).
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+---
 
-## Running end-to-end tests
+# proyecto_pwa (English)
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+An Angular 14 project (March-April 2023) to try out turning an Angular app into a PWA. It is very basic: the page content is still the Angular CLI template.
 
-## Further help
+## What's inside
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+- `ServiceWorkerModule` registered (`ngsw-worker.js`) with its configuration in `ngsw-config.json`.
+- `src/manifest.webmanifest` with icons from 72 to 512 px.
+- `ng build` compiles without errors. I have not checked from here that it can be installed as an app or that the service worker works.
+
+## Trying it
+
+The service worker only runs in the production build, which has to be served by a static server, for example:
+
+```
+npm ci
+npx ng build
+npx http-server -p 8080 dist/proyecto_pwa
+```
+
+## License
+
+MIT, see [LICENSE](LICENSE).
