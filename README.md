@@ -1,27 +1,49 @@
-# Componentesangular
+# componentesangular
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 15.0.3.
+Aplicación Angular 15 (enero de 2023) para practicar componentes, directivas y formularios con `ngModel`.
 
-## Development server
+## Qué hay
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+- `listado`: una lista de frutas a la que se pueden añadir elementos desde un campo de texto.
+- `misclientes`: lista de clientes (nombre y dirección) con formulario para añadir y botón para borrar, usando la clase `Cliente`.
+- `condicionales`: un componente con contenido que depende de una condición (`*ngIf`).
+- `ng build` compila sin errores. No he abierto la aplicación en un navegador desde aquí.
 
-## Code scaffolding
+## Cómo probarlo
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+```
+npm ci
+npx ng serve
+```
 
-## Build
+y abre `http://localhost:4200/`.
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+## Licencia
 
-## Running unit tests
+MIT, ver [LICENSE](LICENSE).
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+---
 
-## Running end-to-end tests
+# componentesangular (English)
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+An Angular 15 app (January 2023) to practice components, directives and forms with `ngModel`.
 
-## Further help
+## What's inside
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+- `listado`: a list of fruits you can add to from a text field.
+- `misclientes`: a list of customers (name and address) with a form to add and a button to delete, using the `Cliente` class.
+- `condicionales`: a component whose content depends on a condition (`*ngIf`).
+- `ng build` compiles without errors. I have not opened the app in a browser from here.
+
+## Trying it
+
+```
+npm ci
+npx ng serve
+```
+
+then open `http://localhost:4200/`.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
