@@ -1,27 +1,47 @@
-# Rutas
+# rutas
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 15.1.5.
+Aplicación Angular 15 (febrero de 2023) para practicar el enrutado: dos páginas, `home` y `about`, con un menú de navegación y una redirección de la ruta vacía a `home`.
 
-## Development server
+## Qué hay
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+- `app-routing.module.ts` con las rutas `/home`, `/about` y la redirección desde `/`.
+- Componentes `HomeComponent` y `AboutComponent`, y un menú con `routerLink` en `app.component.html`.
+- `ng build` compila sin errores. No he abierto la aplicación en un navegador desde aquí.
 
-## Code scaffolding
+## Cómo probarlo
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+```
+npm ci
+npx ng serve
+```
 
-## Build
+y abre `http://localhost:4200/`.
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+## Licencia
 
-## Running unit tests
+MIT, ver [LICENSE](LICENSE).
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+---
 
-## Running end-to-end tests
+# rutas (English)
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+An Angular 15 app (February 2023) to practice routing: two pages, `home` and `about`, with a navigation menu and a redirect from the empty path to `home`.
 
-## Further help
+## What's inside
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+- `app-routing.module.ts` with the `/home` and `/about` routes and the redirect from `/`.
+- `HomeComponent` and `AboutComponent`, and a `routerLink` menu in `app.component.html`.
+- `ng build` compiles without errors. I have not opened the app in a browser from here.
+
+## Trying it
+
+```
+npm ci
+npx ng serve
+```
+
+then open `http://localhost:4200/`.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
