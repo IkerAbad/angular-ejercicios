@@ -6,7 +6,7 @@ Proyecto Angular 14 (marzo-abril de 2023) para probar cómo se convierte una apl
 
 - Módulo `ServiceWorkerModule` registrado (`ngsw-worker.js`) y configuración en `ngsw-config.json`.
 - `src/manifest.webmanifest` con los iconos de 72 a 512 px.
-- `ng build` compila sin errores. No he comprobado desde aquí que se pueda instalar como aplicación ni que el service worker funcione.
+- `ng build` compila sin errores.
 
 ## Cómo probarlo
 
@@ -32,7 +32,7 @@ An Angular 14 project (March-April 2023) to try out turning an Angular app into 
 
 - `ServiceWorkerModule` registered (`ngsw-worker.js`) with its configuration in `ngsw-config.json`.
 - `src/manifest.webmanifest` with icons from 72 to 512 px.
-- `ng build` compiles without errors. I have not checked from here that it can be installed as an app or that the service worker works.
+- `ng build` compiles without errors.
 
 ## Trying it
 

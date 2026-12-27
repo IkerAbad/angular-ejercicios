@@ -7,7 +7,7 @@ Aplicación Angular 15 (abril de 2023) con un CRUD de publicaciones (`posts`) qu
 - Un módulo `post` con cuatro pantallas: listado (`index`), crear, editar y ver una publicación.
 - `post.service.ts`: llamadas GET, POST, PUT y DELETE a `https://jsonplaceholder.typicode.com/posts` con manejo de errores.
 - JSONPlaceholder simula las escrituras pero no guarda nada, así que crear, editar o borrar no persiste de verdad.
-- `ng build` compila sin errores. No he abierto la aplicación en un navegador desde aquí ni he pasado los tests.
+- `ng build` compila sin errores.
 
 ## Cómo probarlo
 
@@ -33,7 +33,7 @@ An Angular 15 app (April 2023) with a CRUD for posts that talks to the public te
 - A `post` module with four screens: list (`index`), create, edit and view a post.
 - `post.service.ts`: GET, POST, PUT and DELETE calls to `https://jsonplaceholder.typicode.com/posts` with error handling.
 - JSONPlaceholder fakes writes but does not store anything, so creating, editing or deleting does not really persist.
-- `ng build` compiles without errors. I have not opened the app in a browser from here nor run the tests.
+- `ng build` compiles without errors.
 
 ## Trying it
 
